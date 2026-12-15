@@ -13,7 +13,7 @@
 
 ### [下载整合包](https://github.com/Mango1337cc/millenaire-modpack-by-Mango1337/releases/download/v1.0.1/millenaire-modpack-by-Mango1337.zip)
 
-[发布页](https://github.com/Mango1337cc/millenaire-modpack-by-Mango1337/releases/tag/v1.0.1) · 约 954 MB · 免登录直接下载
+[发布页](https://github.com/Mango1337cc/millenaire-modpack-by-Mango1337/releases/tag/v1.0.1) · 约 954 MB
 
 </div>
 
@@ -28,17 +28,18 @@
 | 光影加载 | Iris + Sodium |
 | 模组 | 310 个 |
 | 材质包 | 12 个 |
-| 光影 | 10 套，默认不指定，由玩家自己选择 |
+| 光影 | 10 套 |
 | 使用方式 | 仅客户端，不需要服务端 |
 
-## 安装
-
-1. 下载上方的整合包压缩包，不要解压。
-2. 打开 PCL，选择「导入整合包」，选中这个 zip。
-3. 按提示安装 NeoForge 21.1.268。
-4. 启动游戏即可。
-
 压缩包里附有模组清单和键位列表，可以查看每个模组、材质包的中文名和汉化来源。
+
+## 截图
+
+<p align="center">
+  <img src="shot-day.jpg" alt="白天的村庄" width="32%">
+  <img src="shot-sunset.jpg" alt="黄昏的村庄" width="32%">
+  <img src="shot-night.jpg" alt="夜里的村庄" width="32%">
+</p>
 
 ## 反馈
 
