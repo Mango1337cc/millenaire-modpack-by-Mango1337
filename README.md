@@ -43,4 +43,6 @@
 
 ## 反馈
 
-反馈：QID `Mango1337o`，或发邮件到 [mango1337.cc@foxmail.com](mailto:mango1337.cc@foxmail.com)。
+反馈：QQ：`3401852674`，或发邮件到 [mango1337.cc@foxmail.com](mailto:mango1337.cc@foxmail.com)。
+
+个人主页：[mango1337.cc](https://mango1337.cc)
